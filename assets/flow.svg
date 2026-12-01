@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="130" viewBox="0 0 760 130" role="img" aria-labelledby="t d">
+<title id="t">BikeLedger maintenance cycle</title><desc id="d">Record distance, log service, and review upcoming maintenance.</desc>
+<rect width="760" height="130" rx="18" fill="#111827"/>
+<g fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-linecap="round"><path d="M215 65h75m-9-8 9 8-9 8M465 65h75m-9-8 9 8-9 8"/></g>
+<g font-family="system-ui,sans-serif" text-anchor="middle">
+<rect x="25" y="25" width="190" height="80" rx="12" fill="#1f2937" stroke="#374151"/><text x="120" y="57" fill="#e5e7eb" font-size="15" font-weight="700">1 · Record distance</text><text x="120" y="79" fill="#9ca3af" font-size="12">Update the odometer</text>
+<rect x="290" y="25" width="175" height="80" rx="12" fill="#1f2937" stroke="#374151"/><text x="377" y="57" fill="#e5e7eb" font-size="15" font-weight="700">2 · Log service</text><text x="377" y="79" fill="#9ca3af" font-size="12">Set the next interval</text>
+<rect x="540" y="25" width="195" height="80" rx="12" fill="#1f2937" stroke="#374151"/><text x="637" y="57" fill="#e5e7eb" font-size="15" font-weight="700">3 · Check due work</text><text x="637" y="79" fill="#9ca3af" font-size="12">Distance or calendar date</text>
+</g><circle cx="637" cy="12" r="3" fill="#34d399"><animate attributeName="opacity" values="1;.25;1" dur="1.8s" repeatCount="indefinite"/></circle></svg>
